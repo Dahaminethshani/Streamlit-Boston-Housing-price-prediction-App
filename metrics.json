@@ -1,0 +1,20 @@
+{
+  "selected_model": null,
+  "cv_results": {
+    "LinearRegression": {
+      "cv_r2": null,
+      "cv_rmse": null,
+      "error": "No numeric features available for training."
+    },
+    "RandomForest": {
+      "cv_r2": null,
+      "cv_rmse": null,
+      "error": "No numeric features available for training."
+    }
+  },
+  "test_r2": null,
+  "test_rmse": null,
+  "n_train": 405,
+  "n_test": 102,
+  "features_used": []
+}
